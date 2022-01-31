@@ -40,9 +40,21 @@ PySiden kotisivut löytyvät osoitteesta:
 
 ## Käyttöliittymän tekeminen Designer-ohjelmalla
 
-Kirjoita terminaali-ikkunaan komento `pyside6-designer`
+Qt:n mukana tulee käyttöliittymän rakentamiseen tarkoitettu työkalu nimeltä Qt Designer.
+
+Käynnistä Qt Designer kirjoittamalla terminaali-ikkunaan komento `pyside6-designer`
 * Huom. pitää olla virtuaaliympäristö aktiivisena. Näet tämän `(venv)`-tekstistä.
-* Huom2. Ohjelma jää yleensä VSCoden alle, joten se pitää valita vielä erikseen tehtäväpalkista. Vihreä D-ikooni.
+* Huom2. Ohjelma jää yleensä VSCoden alle, joten se pitää valita vielä erikseen
+  tehtäväpalkista. Vihreä D-ikooni.
 
+Kun olet tehnyt käyttöliittämän Qt Designerilla, niin tallenna se tiedostoon.
+Designer asettaa käyttöliittymätiedostolle päätteeksi `.ui`.  Näistä puhutaan siten
+nimellä UI-tiedosto.
 
+### VSCode:n asettaminen avaamaan UI-tiedostot
 
+Klikkaa VSCodessa UI-tiedostoa oikealla hiiren napilla ja valitse
+"Edit Form (Qt Designer UI File)".
+ * VSCode ei löydä Qt Designeria ja kysyy kolme eri valintaa "Set Tool Path" ja "Install ..."
+ * Valitse "Set Tool Path"
+ * Etsi tiedostoista virtuaaliympäristösi `venv` ja sen alta `Scripts` ja valitse sieltä `pyside6-designer`
