@@ -36,7 +36,9 @@ PySiden kotisivut löytyvät osoitteesta:
     * Mene kohtaan "Qt For Python › Uic: Args"
     * Klikkaa kynän kuvaa (OK ja Cancel-napit tulevat näkyviin)
     * Vaihda tekstin paikalle:
-      * ```-o "${workspaceFolder}${pathSeparator}${relativeFileDirname}${pathSeparator}${fileBasenameNoExtension}_ui.py"```
+      ```
+      -o "${workspaceFolder}${pathSeparator}${relativeFileDirname}${pathSeparator}${fileBasenameNoExtension}_ui.py"
+      ```
     * Tämä muuttaa UI-tiedostojen kääntämisen tuloksena syntyvien Python-tiedostojen polun.
       UI-tiedostoista on kerrottu lisää seuraavassa kohdassa.
 
