@@ -8,3 +8,20 @@ PySiden kotisivut löytyvät osoitteesta:
 * https://wiki.qt.io/Qt_for_Python
 
 
+## Asennus
+
+1. Tee GitHubiin uusi projekti osoitteesta https://github.com valitsemalla "New" (tai suoraan osoitteesta https://github.com/new)
+   * Keksi joku kiva nimi projektille, esim. "pysideprojekti"
+   * Valitse .gitignore-pohjaksi Python
+2. Kloonaa projekti koneellesi valitsemalla vihreä "Code"-nappi ja sieltä "Open with GitHub Destop"
+3. Klikkaa GitHub Destopissa "Clone"-nappia
+4. Avaa projekti GitHub Desktopista VSCode:een
+5. Tee projektiin `main.py` -niminen tiedosto (vielä tyhjä)
+6. Asenna virtuaaliympäristö
+   * Avaa uusi terminaali
+   * Kirjoita komento: `python3 -m venv venv`
+7. Aktoivoi virtuaaliympäristö
+   * Klikkaa alareunasta sinisestä palkista Python tekstiä ja valitse interpreter pathiksi `.\venv\Scritps\python.exe`
+8. Avaa uusi terminaali
+   * Tarkista että uusi terminaali aukeaa virtuaaliympäristöön
+     - Tämän näkee rivin alussa olevasta `(venv)`-tekstistä
