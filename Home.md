@@ -37,6 +37,9 @@ PySiden kotisivut löytyvät osoitteesta:
     * Klikkaa kynän kuvaa (OK ja Cancel-napit tulevat näkyviin)
     * Vaihda tekstin paikalle:
       * `-o "${workspaceFolder}${pathSeparator}${fileBasenameNoExtension}_ui.py"`
+    * Tämä muuttaa UI-tiedostojen kääntämisen tuloksena syntyvien Python-tiedostojen polun.
+      UI-tiedostoista on kerrottu lisää seuraavassa kohdassa.
+
 
 ## Käyttöliittymän tekeminen Designer-ohjelmalla
 
@@ -55,6 +58,25 @@ nimellä UI-tiedosto.
 
 Klikkaa VSCodessa UI-tiedostoa oikealla hiiren napilla ja valitse
 "Edit Form (Qt Designer UI File)".
- * VSCode ei löydä Qt Designeria ja kysyy kolme eri valintaa "Set Tool Path" ja "Install ..."
+ * VSCode ei löydä Qt Designeria ja kysyy kolme eri valintaa
+   "Set Tool Path" ja "Install ..."
  * Valitse "Set Tool Path"
- * Etsi tiedostoista virtuaaliympäristösi `venv` ja sen alta `Scripts` ja valitse sieltä `pyside6-designer`
+ * Etsi tiedostoista virtuaaliympäristösi `venv` ja sen alta `Scripts`
+   ja valitse sieltä `pyside6-designer`
+
+Tämän jälkeen saat UI-tiedostot avattua VSCodesta oikealla hiiren
+napilla (kuten yllä).
+
+### Käyttöliittymän ottaminen käyttöön Python-ohjelmaan
+
+Designerilla tehty UI-tiedosto on XML:ää eikä siten sovellu suoraan
+Pythonista käytettäväksi.  UI-tiedosto pitää ensin kääntää Python-tiedostoksi
+UIC-työkalulla:
+  * Käännä UI-tiedosto Python-tiedostoksi klikkaamalla UI-tiedostoa hiiren
+    oikealla napilla ja valitse "Compile Form (Qt Designer UI File) into
+    Qt for Python File"
+  * Pitäisi syntyä tiedosto, jolla on muuten sama tiedoston nimi kuin
+    UI-tiedostolla mutta `.ui`:n tilalle tulee `_ui.py`.
+
+
+
