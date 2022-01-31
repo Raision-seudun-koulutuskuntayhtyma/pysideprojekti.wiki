@@ -42,5 +42,7 @@ PySiden kotisivut löytyvät osoitteesta:
 
 Kirjoita terminaali-ikkunaan komento `pyside6-designer`
 * Huom. pitää olla virtuaaliympäristö aktiivisena. Näet tämän `(venv)`-tekstistä.
+* Huom2. Ohjelma jää yleensä VSCoden alle, joten se pitää valita vielä erikseen tehtäväpalkista. Vihreä D-ikooni.
+
 
 
