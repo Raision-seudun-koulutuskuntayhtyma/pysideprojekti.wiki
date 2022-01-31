@@ -78,5 +78,26 @@ UIC-työkalulla:
   * Pitäisi syntyä tiedosto, jolla on muuten sama tiedoston nimi kuin
     UI-tiedostolla mutta `.ui`:n tilalle tulee `_ui.py`.
 
+Käyttöliittymän saa Python-koodin nyt importoimalla sen. Lisäksi
+UI pitää alustaa kutsumalla `setupUi`:ta.  Esim:
+```python
+import sys
+from PySide6.QtWidgets import QApplication, QMainWindow
+
+from quiz_ui import Ui_MainWindow
+
+class MainWindow(QMainWindow):
+    def __init__(self):
+        super().__init__()
+        self.ui = Ui_MainWindow()
+        self.ui.setupUi(self)
 
 
+if __name__ == "__main__":
+    app = QApplication(sys.argv)
+
+    window = MainWindow()
+    window.show()
+
+    sys.exit(app.exec())
+```
