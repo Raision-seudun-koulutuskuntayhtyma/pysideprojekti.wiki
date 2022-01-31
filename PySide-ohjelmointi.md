@@ -25,3 +25,15 @@ PySiden kotisivut löytyvät osoitteesta:
 8. Avaa uusi terminaali
    * Tarkista että uusi terminaali aukeaa virtuaaliympäristöön
      - Tämän näkee rivin alussa olevasta `(venv)`-tekstistä
+9. Asenna pyside6 virtuaaliympäristöön komennolla: `pip install pyside6`
+10. Asenna VSCodeen lisäosa Qt for Python (Shuang Wu)
+   * Valitse extensions ikoni vasemmasta reunasta (viides ylhäältä)
+   * Etsi "qt python"
+   * Klikkaa "Install"
+11. Asettele lisäosan UIC-komento uusiksi
+   * Klikkaa lisäosan sivulta hammasratasikonia (Uninstall napin oikealla puolella)
+   * Valitse Extension Settings
+   * Mene kohtaan "Qt For Python › Uic: Args"
+   * Klikkaa kynän kuvaa (OK ja Cancel-napit tulevat näkyviin)
+   * Vaihda tekstin paikalle:
+     * `-o "${workspaceFolder}${pathSeparator}${fileBasenameNoExtension}_ui.py"`
