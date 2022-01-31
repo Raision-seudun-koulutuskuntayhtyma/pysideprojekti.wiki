@@ -37,3 +37,10 @@ PySiden kotisivut löytyvät osoitteesta:
     * Klikkaa kynän kuvaa (OK ja Cancel-napit tulevat näkyviin)
     * Vaihda tekstin paikalle:
       * `-o "${workspaceFolder}${pathSeparator}${fileBasenameNoExtension}_ui.py"`
+
+## Käyttöliittymän tekeminen Designer-ohjelmalla
+
+Kirjoita terminaali-ikkunaan komento `pyside6-designer`
+* Huom. pitää olla virtuaaliympäristö aktiivisena. Näet tämän `(venv)`-tekstistä.
+
+
